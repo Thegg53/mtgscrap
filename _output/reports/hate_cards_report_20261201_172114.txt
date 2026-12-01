@@ -1,0 +1,400 @@
+================================================================================
+LEGACY HATE CARDS ANALYSIS
+Source: legacy_decklists_20261201_172114.csv
+================================================================================
+
+
+HOGAAK TEMPO
+--------------------------------------------------------------------------------
+
+  MAINDECK:
+    • Wasteland                                avg:  3.9x  |  100% of decks
+    • Orcish Bowmasters                        avg:  3.0x  |   98% of decks
+
+  SIDEBOARD:
+    • Force of Negation                        avg:  1.8x  |   93% of decks
+    • Consign to Memory                        avg:  2.1x  |   82% of decks
+    • Dauthi Voidwalker                        avg:  2.4x  |   76% of decks
+
+
+SNEAK AND SHOW
+--------------------------------------------------------------------------------
+
+  SIDEBOARD:
+    • Consign to Memory                        avg:  1.9x  |   96% of decks
+    • Abrade                                   avg:  1.2x  |   87% of decks
+    • Pyroblast                                avg:  1.6x  |   76% of decks
+    • Red Elemental Blast                      avg:  1.4x  |   35% of decks
+    • Mindbreak Trap                           avg:  1.0x  |   34% of decks
+
+
+LANDS
+--------------------------------------------------------------------------------
+
+  MAINDECK:
+    • Bojuka Bog                               avg:  1.0x  |  100% of decks
+    • Boseiju, Who Endures                     avg:  3.3x  |  100% of decks
+    • Wasteland                                avg:  4.0x  |  100% of decks
+    • Pithing Needle                           avg:  1.0x  |   99% of decks
+    • Ghost Quarter                            avg:  1.2x  |   99% of decks
+    • Sphere of Resistance                     avg:  4.0x  |   54% of decks
+    • Disruptor Flute                          avg:  2.1x  |   46% of decks
+    • Soul-Guide Lantern                       avg:  1.0x  |   42% of decks
+
+  SIDEBOARD:
+    • Force of Vigor                           avg:  2.5x  |   99% of decks
+    • Endurance                                avg:  2.3x  |   96% of decks
+    • Disruptor Flute                          avg:  2.0x  |   83% of decks
+
+
+ELDRAZI
+--------------------------------------------------------------------------------
+
+  MAINDECK:
+    • Chalice of the Void                      avg:  4.0x  |   97% of decks
+    • Wasteland                                avg:  4.0x  |   97% of decks
+
+  SIDEBOARD:
+    • Disruptor Flute                          avg:  3.0x  |  100% of decks
+    • Leyline of the Void                      avg:  3.9x  |   97% of decks
+    • Warping Wail                             avg:  2.3x  |   93% of decks
+    • Null Rod                                 avg:  2.2x  |   76% of decks
+
+
+IZZET DELVER
+--------------------------------------------------------------------------------
+
+  MAINDECK:
+    • Wasteland                                avg:  4.0x  |  100% of decks
+
+  SIDEBOARD:
+    • Consign to Memory                        avg:  2.0x  |   99% of decks
+    • Pyroblast                                avg:  2.5x  |   99% of decks
+    • Force of Negation                        avg:  2.1x  |   99% of decks
+    • Hydroblast                               avg:  1.5x  |   89% of decks
+    • Meltdown                                 avg:  1.1x  |   63% of decks
+
+
+DOOMSDAY
+--------------------------------------------------------------------------------
+
+  SIDEBOARD:
+    • Force of Negation                        avg:  2.2x  |   98% of decks
+    • Leyline of the Void                      avg:  3.5x  |   65% of decks
+    • Flusterstorm                             avg:  1.3x  |   48% of decks
+    • Dauthi Voidwalker                        avg:  2.8x  |   37% of decks
+
+
+SEWER CAM COMBO
+--------------------------------------------------------------------------------
+
+  SIDEBOARD:
+    • Flusterstorm                             avg:  2.3x  |   94% of decks
+    • Pithing Needle                           avg:  1.0x  |   91% of decks
+    • Disruptor Flute                          avg:  1.7x  |   85% of decks
+    • Abrade                                   avg:  1.2x  |   62% of decks
+    • Consign to Memory                        avg:  2.0x  |   40% of decks
+
+
+BOROS ENERGY
+--------------------------------------------------------------------------------
+
+  MAINDECK:
+    • Wasteland                                avg:  4.0x  |   99% of decks
+
+  SIDEBOARD:
+    • Pyroblast                                avg:  1.8x  |   78% of decks
+    • Deafening Silence                        avg:  3.3x  |   68% of decks
+    • Surgical Extraction                      avg:  2.1x  |   64% of decks
+    • Red Elemental Blast                      avg:  1.6x  |   55% of decks
+    • Disruptor Flute                          avg:  1.8x  |   42% of decks
+
+
+ALUREN
+--------------------------------------------------------------------------------
+
+  MAINDECK:
+    • Boseiju, Who Endures                     avg:  1.0x  |  100% of decks
+
+  SIDEBOARD:
+    • Veil of Summer                           avg:  1.7x  |   99% of decks
+    • Consign to Memory                        avg:  2.4x  |   96% of decks
+    • Force of Negation                        avg:  1.2x  |   89% of decks
+    • Boseiju, Who Endures                     avg:  1.0x  |   73% of decks
+    • Leyline of the Void                      avg:  3.8x  |   34% of decks
+
+
+MYSTIC FORGE COMBO
+--------------------------------------------------------------------------------
+
+  MAINDECK:
+    • Pithing Needle                           avg:  1.0x  |  100% of decks
+    • The One Ring                             avg:  4.0x  |  100% of decks
+    • Karn, the Great Creator                  avg:  4.0x  |  100% of decks
+
+  SIDEBOARD:
+    • Leyline of the Void                      avg:  3.2x  |   95% of decks
+    • Disruptor Flute                          avg:  1.4x  |   94% of decks
+
+
+DIMIR TEMPO
+--------------------------------------------------------------------------------
+
+  MAINDECK:
+    • Wasteland                                avg:  3.9x  |  100% of decks
+    • Orcish Bowmasters                        avg:  2.7x  |   98% of decks
+
+  SIDEBOARD:
+    • Force of Negation                        avg:  1.8x  |   96% of decks
+    • Hydroblast                               avg:  1.8x  |   86% of decks
+    • Consign to Memory                        avg:  2.6x  |   80% of decks
+    • Null Rod                                 avg:  1.0x  |   59% of decks
+    • Dauthi Voidwalker                        avg:  2.1x  |   57% of decks
+
+
+BEANSTALK CONTROL NON YORION
+--------------------------------------------------------------------------------
+
+  MAINDECK:
+    • Wasteland                                avg:  2.6x  |   40% of decks
+
+  SIDEBOARD:
+    • Consign to Memory                        avg:  2.8x  |  100% of decks
+    • Wrath of the Skies                       avg:  1.9x  |   87% of decks
+    • Hydroblast                               avg:  1.3x  |   74% of decks
+    • Rest in Peace                            avg:  2.0x  |   49% of decks
+    • Pyroblast                                avg:  1.7x  |   47% of decks
+    • Surgical Extraction                      avg:  1.2x  |   43% of decks
+    • Force of Negation                        avg:  2.0x  |   38% of decks
+
+
+MARDU ENERGY
+--------------------------------------------------------------------------------
+
+  MAINDECK:
+    • Orcish Bowmasters                        avg:  3.8x  |  100% of decks
+    • Wasteland                                avg:  3.9x  |  100% of decks
+
+  SIDEBOARD:
+    • Deafening Silence                        avg:  2.7x  |   97% of decks
+    • Leyline of the Void                      avg:  4.0x  |   97% of decks
+    • Red Elemental Blast                      avg:  1.5x  |   84% of decks
+    • Pyroblast                                avg:  1.8x  |   58% of decks
+    • Stony Silence                            avg:  2.3x  |   50% of decks
+    • Clarion Conqueror                        avg:  1.1x  |   45% of decks
+    • Wrath of the Skies                       avg:  2.0x  |   37% of decks
+
+
+DEATH AND TAXES YORION BLACK WHITE
+--------------------------------------------------------------------------------
+
+  MAINDECK:
+    • Wasteland                                avg:  4.0x  |  100% of decks
+    • Orcish Bowmasters                        avg:  1.5x  |   47% of decks
+
+  SIDEBOARD:
+    • Disruptor Flute                          avg:  2.7x  |  100% of decks
+    • Wrath of the Skies                       avg:  2.8x  |  100% of decks
+    • Faerie Macabre                           avg:  1.5x  |   60% of decks
+    • Deafening Silence                        avg:  2.9x  |   56% of decks
+    • Surgical Extraction                      avg:  1.1x  |   56% of decks
+    • Leyline of the Void                      avg:  3.9x  |   44% of decks
+
+
+TRON
+--------------------------------------------------------------------------------
+
+  MAINDECK:
+    • The One Ring                             avg:  3.9x  |  100% of decks
+    • Karn, the Great Creator                  avg:  4.0x  |  100% of decks
+    • Petrified Hamlet                         avg:  3.6x  |  100% of decks
+    • Disruptor Flute                          avg:  3.0x  |   68% of decks
+
+  SIDEBOARD:
+    • Disruptor Flute                          avg:  1.2x  |   82% of decks
+    • Leyline of the Void                      avg:  4.0x  |   55% of decks
+
+
+ELVES
+--------------------------------------------------------------------------------
+
+  MAINDECK:
+    • Boseiju, Who Endures                     avg:  1.7x  |   95% of decks
+    • Collector Ouphe                          avg:  1.0x  |   72% of decks
+    • Endurance                                avg:  1.0x  |   35% of decks
+
+  SIDEBOARD:
+    • Leyline of the Void                      avg:  3.7x  |   95% of decks
+    • Force of Vigor                           avg:  2.1x  |   89% of decks
+    • Thoughtseize                             avg:  3.0x  |   48% of decks
+    • Endurance                                avg:  1.3x  |   35% of decks
+
+
+THE EPIC STORM
+--------------------------------------------------------------------------------
+
+  SIDEBOARD:
+    • Boseiju, Who Endures                     avg:  1.9x  |  100% of decks
+    • Thoughtseize                             avg:  1.0x  |   97% of decks
+    • Veil of Summer                           avg:  1.7x  |   55% of decks
+
+
+OMNI TELL
+--------------------------------------------------------------------------------
+
+  SIDEBOARD:
+    • Consign to Memory                        avg:  2.2x  |   76% of decks
+    • Surgical Extraction                      avg:  1.6x  |   48% of decks
+
+
+JESKAI CONTROL
+--------------------------------------------------------------------------------
+
+  MAINDECK:
+    • Teferi, Time Raveler                     avg:  1.8x  |   88% of decks
+    • Narset, Parter of Veils                  avg:  1.2x  |   42% of decks
+
+  SIDEBOARD:
+    • Consign to Memory                        avg:  2.6x  |  100% of decks
+    • Pyroblast                                avg:  2.2x  |   96% of decks
+    • Hydroblast                               avg:  1.5x  |   85% of decks
+    • Wrath of the Skies                       avg:  1.1x  |   77% of decks
+    • Lavinia, Azorius Renegade                avg:  1.9x  |   58% of decks
+    • Rest in Peace                            avg:  1.6x  |   54% of decks
+    • Red Elemental Blast                      avg:  1.0x  |   38% of decks
+    • Surgical Extraction                      avg:  1.0x  |   38% of decks
+
+
+JESKAI TEMPO
+--------------------------------------------------------------------------------
+
+  MAINDECK:
+    • Wasteland                                avg:  4.0x  |  100% of decks
+
+  SIDEBOARD:
+    • Pyroblast                                avg:  2.0x  |  100% of decks
+    • Wrath of the Skies                       avg:  2.1x  |  100% of decks
+    • Hydroblast                               avg:  1.8x  |   96% of decks
+    • Lavinia, Azorius Renegade                avg:  1.2x  |   92% of decks
+    • Consign to Memory                        avg:  1.3x  |   88% of decks
+    • Rest in Peace                            avg:  2.0x  |   83% of decks
+    • Force of Negation                        avg:  1.2x  |   79% of decks
+
+
+AZORIUS TEMPO
+--------------------------------------------------------------------------------
+
+  MAINDECK:
+    • Wasteland                                avg:  4.0x  |  100% of decks
+    • Teferi, Time Raveler                     avg:  1.5x  |   37% of decks
+
+  SIDEBOARD:
+    • Lavinia, Azorius Renegade                avg:  1.9x  |  100% of decks
+    • Wrath of the Skies                       avg:  2.1x  |  100% of decks
+    • Force of Negation                        avg:  1.7x  |   73% of decks
+    • Surgical Extraction                      avg:  1.5x  |   67% of decks
+    • Consign to Memory                        avg:  1.6x  |   60% of decks
+    • Rest in Peace                            avg:  1.5x  |   57% of decks
+    • Hydroblast                               avg:  1.4x  |   33% of decks
+
+
+LED DREDGE
+--------------------------------------------------------------------------------
+
+  SIDEBOARD:
+    • Leyline of Sanctity                      avg:  3.9x  |   96% of decks
+
+
+OOPS ALL SPELLS
+--------------------------------------------------------------------------------
+
+  SIDEBOARD:
+    • Force of Vigor                           avg:  4.0x  |   61% of decks
+    • Leyline of Sanctity                      avg:  4.0x  |   36% of decks
+
+
+SELESNYA DEPTHS
+--------------------------------------------------------------------------------
+
+  MAINDECK:
+    • Bojuka Bog                               avg:  1.0x  |  100% of decks
+    • Boseiju, Who Endures                     avg:  1.4x  |  100% of decks
+    • Wasteland                                avg:  2.9x  |  100% of decks
+    • Endurance                                avg:  1.0x  |   53% of decks
+    • Ghost Quarter                            avg:  1.0x  |   47% of decks
+    • Pithing Needle                           avg:  1.0x  |   35% of decks
+
+  SIDEBOARD:
+    • Collector Ouphe                          avg:  1.1x  |  100% of decks
+    • Force of Vigor                           avg:  1.8x  |   94% of decks
+    • Endurance                                avg:  1.3x  |   71% of decks
+    • Deafening Silence                        avg:  2.2x  |   59% of decks
+    • Consign to Memory                        avg:  2.6x  |   41% of decks
+
+
+GOBLINS
+--------------------------------------------------------------------------------
+
+  MAINDECK:
+    • Wasteland                                avg:  3.7x  |   91% of decks
+    • Endurance                                avg:  2.3x  |   36% of decks
+
+  SIDEBOARD:
+    • Disruptor Flute                          avg:  2.3x  |   82% of decks
+    • Leyline of the Void                      avg:  3.7x  |   82% of decks
+    • Mindbreak Trap                           avg:  1.1x  |   64% of decks
+    • Chalice of the Void                      avg:  3.3x  |   55% of decks
+    • Red Elemental Blast                      avg:  1.8x  |   55% of decks
+    • Pyroblast                                avg:  2.0x  |   45% of decks
+    • Meltdown                                 avg:  1.5x  |   36% of decks
+    • Null Rod                                 avg:  1.0x  |   36% of decks
+
+
+CEPHALID BREAKFAST
+--------------------------------------------------------------------------------
+
+  MAINDECK:
+    • Teferi, Time Raveler                     avg:  2.0x  |   33% of decks
+
+  SIDEBOARD:
+    • Force of Negation                        avg:  1.8x  |   72% of decks
+    • Consign to Memory                        avg:  2.2x  |   67% of decks
+    • Pithing Needle                           avg:  1.0x  |   56% of decks
+    • Lavinia, Azorius Renegade                avg:  1.6x  |   44% of decks
+    • Surgical Extraction                      avg:  1.7x  |   39% of decks
+    • Flusterstorm                             avg:  1.0x  |   33% of decks
+
+
+RED STOMPY
+--------------------------------------------------------------------------------
+
+  MAINDECK:
+    • Chalice of the Void                      avg:  4.0x  |  100% of decks
+    • The One Ring                             avg:  3.9x  |  100% of decks
+
+  SIDEBOARD:
+    • Leyline of the Void                      avg:  4.0x  |   94% of decks
+    • Disruptor Flute                          avg:  3.1x  |   71% of decks
+    • Null Rod                                 avg:  1.6x  |   47% of decks
+
+
+REANIMATOR
+--------------------------------------------------------------------------------
+
+  SIDEBOARD:
+    • Thoughtseize                             avg:  2.0x  |   89% of decks
+
+
+CREATIVE TECHNIQUE
+--------------------------------------------------------------------------------
+
+  MAINDECK:
+    • Petrified Hamlet                         avg:  3.4x  |   91% of decks
+    • Boseiju, Who Endures                     avg:  3.0x  |   82% of decks
+
+  SIDEBOARD:
+    • Leyline of the Void                      avg:  3.5x  |  100% of decks
+    • Boseiju, Who Endures                     avg:  1.0x  |   73% of decks
+    • Petrified Hamlet                         avg:  1.0x  |   45% of decks
+
+================================================================================
